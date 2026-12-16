@@ -112,44 +112,6 @@ Bad records are preserved with readable rejection reasons instead of being silen
 └── README.md
 ```
 
-## Resume-ready description
-
-Use these points only after running the project and understanding the code:
-
-- Built a PySpark retail ETL pipeline with explicit schemas, window-based deduplication,
-  dimension joins, and partitioned Parquet outputs.
-- Implemented data-quality validation and rejected-record quarantine for invalid measures and
-  missing dimension keys.
-- Added automated unit and end-to-end tests plus GitHub Actions CI for repeatable validation.
-
-## Interview talking points
-
-- Why financial values use `DecimalType` instead of floating-point types
-- Why a business key plus `updated_at` is used for deduplication
-- Why rejected data is retained for investigation
-- Why Parquet is used for curated data and CSV only for small human-readable reports
-- How the local pipeline could later run on Databricks, Amazon EMR, or another Spark platform
-
-## Ideas for extending the project
-
-- Add incremental processing with Delta Lake or Apache Iceberg
-- Add Great Expectations or Deequ checks
-- Publish aggregate tables to PostgreSQL
-- Orchestrate daily runs with Airflow
-- Add a dashboard in Power BI, Tableau, or Streamlit
-
-## Publish to GitHub
-
-Before publishing, add your name to `LICENSE` and update the repository description if you
-extend the project. Then run:
-
-```bash
-git add .
-git commit -m "Build PySpark retail analytics pipeline"
-git remote add origin https://github.com/YOUR_USERNAME/pyspark-retail-analytics.git
-git push -u origin main
-```
-
 ## License
 
 MIT
