@@ -111,7 +111,3 @@ Bad records are preserved with readable rejection reasons instead of being silen
 ├── pyproject.toml
 └── README.md
 ```
-
-## License
-
-MIT
