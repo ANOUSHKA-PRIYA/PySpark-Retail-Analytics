@@ -1,6 +1,6 @@
 # PySpark Retail Analytics
 
-A small, portfolio-ready data engineering project that turns raw retail CSV files into clean,
+A data engineering project that turns raw retail CSV files into clean,
 query-friendly datasets and sales reports.
 
 The project is intentionally compact: it is large enough to demonstrate practical PySpark
